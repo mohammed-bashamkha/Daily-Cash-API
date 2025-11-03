@@ -68,4 +68,9 @@ class User extends Authenticatable
     {
         return $this->hasMany(RevenuesExpenses::class, 'created_by');
     }
+
+    public function cashbox()
+    {
+        return $this->hasOne(Cashbox::class);
+    }
 }
